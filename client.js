@@ -8,12 +8,12 @@
  * question that the panel picks up and asks on its own.
  */
 window.__ModuleLoader__.load({
-  id: 'dsh-quick-ask',
+  id: '@chen0v0/dsh-quick-ask',
   factory: function (require) {
     var React = require('react')
     var h = React.createElement
 
-    var PACKAGE = 'dsh-quick-ask'
+    var PACKAGE = '@chen0v0/dsh-quick-ask'
     var KIND = 'quick-ask'
     var STORE = 'dsh.quick-ask.v1'
     var BASE = '/api/quick-ask'

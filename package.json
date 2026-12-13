@@ -1,5 +1,5 @@
 {
-  "name": "dsh-quick-ask",
+  "name": "@chen0v0/dsh-quick-ask",
   "version": "1.0.0",
   "description": "Quick ask panel in the DSH right Sidebar: ask about unfamiliar terms, select text to explain it, save the transcript",
   "type": "module",
@@ -23,6 +23,9 @@
   ],
   "engines": {
     "dsh": "^0.3.0-rc.1"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "exports": {
     ".": "./index.js",

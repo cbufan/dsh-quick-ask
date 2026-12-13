@@ -40,7 +40,7 @@
   },
   "plugins": [
     {
-      "name": "dsh-quick-ask",
+      "name": "@chen0v0/dsh-quick-ask",
       "title": {
         "en": "Quick ask",
         "zh": "快捷问答"
