@@ -49,7 +49,7 @@
         "en": "A narrow Q&A panel in the right Sidebar. Select text in an answer and press Explain, or type a question. Pick any model the profile routes through ctx.llm, and save the transcript as Markdown, Word, text, HTML, or CSV.",
         "zh": "右侧栏里的窄问答面板。选中回答中的文字点「解释」，或直接输入问题；可选 DSH 已配置的任意模型，并能把问答保存为 Markdown、Word、纯文本、HTML 或 CSV。"
       },
-      "icon": "https://raw.githubusercontent.com/cbufan/dsh-quick-ask/main/icon.svg",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2Ij4KICA8cmVjdCB4PSI2IiB5PSI4IiB3aWR0aD0iMjQiIGhlaWdodD0iMTYiIHJ4PSI0LjUiIGZpbGw9IiM0YTgzYjgiIC8+CiAgPHBhdGggZD0iTTEyLjUgMjNoNmwtNyA1LjRhMSAxIDAgMCAxLTEuNy0uOFYyM1oiIGZpbGw9IiM0YTgzYjgiIC8+CiAgPHBhdGgKICAgIGQ9Ik0xNS4zIDEzLjlhMi45IDIuOSAwIDEgMSA1LjQgMS43Yy0uNiAxLTEuNSAxLjUtMi4yIDIuMy0uNC41LS42LjktLjYgMS40di4zIgogICAgZmlsbD0ibm9uZSIKICAgIHN0cm9rZT0iI2Y0ZjhmYiIKICAgIHN0cm9rZS13aWR0aD0iMiIKICAgIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIKICAvPgogIDxjaXJjbGUgY3g9IjE3LjkiIGN5PSIyMS40IiByPSIxLjI1IiBmaWxsPSIjZjRmOGZiIiAvPgo8L3N2Zz4K",
       "author": "cbufan",
       "homepage": "https://github.com/cbufan/dsh-quick-ask#readme",
       "repository": {
@@ -57,8 +57,19 @@
       },
       "metadata": {
         "category": "interface",
-        "labels": ["sidebar", "transcript"],
-        "keywords": ["quick ask", "glossary", "explain", "sidebar", "export", "docx", "markdown"]
+        "labels": [
+          "sidebar",
+          "transcript"
+        ],
+        "keywords": [
+          "quick ask",
+          "glossary",
+          "explain",
+          "sidebar",
+          "export",
+          "docx",
+          "markdown"
+        ]
       },
       "versions": [
         {
