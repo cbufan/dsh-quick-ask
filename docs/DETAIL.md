@@ -1,0 +1,1 @@
+![The Quick ask panel docked in the right Sidebar beside a conversation: a selected phrase in an answer flows into the panel, which shows the model chip, the question bubble, a streaming answer, and the composer](preview.svg)

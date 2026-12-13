@@ -1,0 +1,77 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Community plugins",
+    "zh": "社区插件"
+  },
+  "description": {
+    "en": "Third-party DeepSeek Harness bundles published to npm.",
+    "zh": "发布到 npm 的第三方 DeepSeek Harness 插件包。"
+  },
+  "metadata": {
+    "categories": {
+      "interface": {
+        "title": {
+          "en": "Interface",
+          "zh": "界面"
+        }
+      },
+      "productivity": {
+        "title": {
+          "en": "Productivity",
+          "zh": "效率"
+        }
+      }
+    },
+    "labels": {
+      "sidebar": {
+        "title": {
+          "en": "Right Sidebar",
+          "zh": "右侧栏"
+        }
+      },
+      "transcript": {
+        "title": {
+          "en": "Export & transcript",
+          "zh": "导出与记录"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-quick-ask",
+      "title": {
+        "en": "Quick ask",
+        "zh": "快捷问答"
+      },
+      "description": {
+        "en": "A narrow Q&A panel in the right Sidebar. Select text in an answer and press Explain, or type a question. Pick any model the profile routes through ctx.llm, and save the transcript as Markdown, Word, text, HTML, or CSV.",
+        "zh": "右侧栏里的窄问答面板。选中回答中的文字点「解释」，或直接输入问题；可选 DSH 已配置的任意模型，并能把问答保存为 Markdown、Word、纯文本、HTML 或 CSV。"
+      },
+      "icon": "https://raw.githubusercontent.com/cbufan/dsh-quick-ask/main/icon.svg",
+      "author": "cbufan",
+      "homepage": "https://github.com/cbufan/dsh-quick-ask#readme",
+      "repository": {
+        "url": "https://github.com/cbufan/dsh-quick-ask"
+      },
+      "metadata": {
+        "category": "interface",
+        "labels": ["sidebar", "transcript"],
+        "keywords": ["quick ask", "glossary", "explain", "sidebar", "export", "docx", "markdown"]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797158700,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.1"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "title": "Quick ask",
+    "description": "Adds a narrow Q&A panel to the right Sidebar for terms you do not know in an answer. Select text in a reply and press Explain, or type the question in the panel. Every model the profile routes through ctx.llm is selectable — the DeepSeek account route (which spends platform balance, not the free web quota) and any free upstream you configure in Settings, such as a local Ollama or a compatible gateway. Save the transcript as Markdown, Word (.docx), text, HTML, or CSV, each entry numbered and stamped with the time it was asked. Providers with no models are listed as unavailable. The transcript stays inside the panel and never enters the current conversation.",
+    "detail": "docs/DETAIL.md"
+  },
+  "quickAsk": {
+    "title": "Quick ask",
+    "ask": "Ask",
+    "stop": "Stop",
+    "clear": "Clear",
+    "explain": "Explain",
+    "placeholder": "Ask about a term or sentence you do not know…",
+    "empty": "Ask about an unfamiliar term here, or select text in an answer and press Explain.",
+    "thinking": "Thinking…",
+    "noModels": "No configured model is reachable. Sign in or add a model in Settings, then reopen this panel.",
+    "refresh": "Refresh",
+    "noModel": "no models yet",
+    "model": "Model",
+    "signedOut": "Not signed in to DeepSeek, so its models are unavailable. Sign in under the avatar at the bottom left → Settings → Account, then press Refresh. Note: this route spends your DeepSeek platform balance — it is not the free chat.deepseek.com quota.",
+    "usage": "Usage",
+    "save": "Save",
+    "saveAs": "Save as",
+    "failed": "Failed",
+    "note": "Independent of this conversation: answers stay in this panel."
+  }
+}
